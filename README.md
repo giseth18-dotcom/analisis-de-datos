@@ -34,7 +34,7 @@ Una fila no es una persona. Es un país en un mes de un año, y cant_extranjeros
 
 Peso de la temporada alta: llegadas en los meses de temporada alta ÷ llegadas totales del año × 100.
 
-Temporada alta: julio, agosto, noviembre y diciembre. Son los meses que superan el promedio en el índice de temporada de 2015 a 2025, sin contar 2020 y 2021 por la pandemia: diciembre 1,24, julio 1,18, agosto 1,13 y noviembre 1,10.
+Temporada alta: julio, noviembre, diciembre y enero. Son los meses que superan el promedio en el índice de temporada de 2015 a 2025, sin contar 2020 y 2021 por la pandemia: diciembre 1,24, julio 1,18, agosto 1,13 y noviembre 1,10.
 Temporada baja: septiembre y octubre.
 Quién la define: el equipo, con el índice de temporada y el calendario de eventos de Medellín. Mercadeo del hostal la valida.
 Ejemplo: en 2025 la temporada alta suma el 37,2 % de las llegadas del año. Si todos los meses pesaran igual, 4 meses serían el 33,3 %.
