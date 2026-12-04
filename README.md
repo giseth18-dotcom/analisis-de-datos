@@ -52,6 +52,16 @@ De enero de 2015 a junio de 2026. El año 2026 está incompleto.
 3. Variación anual = (llegadas del año − año anterior) ÷ año anterior × 100. 2025 frente a 2024 da +9,1 %.
 4. Peso de la temporada alta = llegadas en julio, agosto, diciembre y enero ÷ llegadas del año × 100. En 2025 da 37,3 %. Si todos los meses pesaran igual, esos 4 meses serían el 33,3 %, así que la temporada sí atrae más visitantes.
 
+| Indicador | Valor | Fórmula | Población | Periodo | Comprobado con |
+|---|---|---|---|---|---|
+| paises de origen en temporada alta | 206 paises | paises distintos con llegada a Medellín | extranjeros no residentes llegados a Medellín en julio, agosto, diciembre y enero | 2023 a 2025 | PENDIENTE |
+| Total de personas que llegaron en temporada alta | 1.109.398 personas | suma de extranjeros no residentes | extranjeros no residentes llegados a Medellín en julio, agosto, diciembre y enero | 2023 a 2025 | SQL (SUM) |
+| Mediana llegadas típicas de un país en un mes de temporada alta | 14,5 personas | valor del medio de las llegadas por país y mes, ordenadas | extranjeros no residentes llegados a Medellín en julio, agosto, diciembre y enero | 2023 a 2025 | PENDIENTE |
+| Crecimiento de llegadas en temporada alta | 46,21 % | (2025 − 2023) ÷ 2023 × 100 | extranjeros no residentes llegados a Medellín en julio, agosto, diciembre y enero | 2023 → 2025 | cuenta a mano: (427.029 − 292.056) ÷ 292.056 × 100 |
+| Peso de Estados Unidos en la temporada alta | 32,98 % | personas de Estados Unidos ÷ total de personas × 100 | extranjeros no residentes llegados a Medellín en julio, agosto, diciembre y enero | 2023 a 2025 | SQL (SUM con CASE WHEN) |
+
+7 filas quedaron a revisión (país sin especificar, o país y mes repetidos con departamento sin especificar); 1 es de la población, de agosto de 2023. No se sumó, así que los indicadores con 2023 pueden quedar un poco por debajo del valor real. Es 1 fila de 1.642, por lo que no cambia las conclusiones.
+
 ### 7. Fuera de alcance
 > Lo que este proyecto NO va a responder.
 
