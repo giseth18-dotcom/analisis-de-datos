@@ -87,6 +87,12 @@ Actividades, presupuesto, tiempo de estadía, edad, sexo, motivo del viaje y tip
 - ¿Dónde o cuándo es distinto?
 - ¿Qué recomendaría y con qué límites?
 
+## Tablero final
+
+[Ver el tablero en Data Studio](https://datastudio.google.com/reporting/7da0593d-67a0-4eea-8c4d-9eb6cf90a28d/page/jVMFG). Qué muestra, cómo se filtró la población y sus límites: [tablero/README.md](tablero/README.md).
+
+Límite principal: la tarjeta «Países de origen» (206) es un texto fijo, porque Data Studio no calcula bien el recuento distinto de países con filtros sobre un CSV. El 206 se comprobó en Colab y en la tabla del tablero.
+
 ## Archivos del proyecto
 
 | Archivo o carpeta | Qué contiene |
@@ -96,7 +102,7 @@ Actividades, presupuesto, tiempo de estadía, edad, sexo, motivo del viaje y tip
 | `datos/originales/` | La muestra tal como se descargó (no se modifica) |
 | `consultas/` | Consultas SQL comentadas (sesión 3) |
 | `notebooks/` | Cuadernos de Colab (sesiones 3 a 5) |
-| `tablero/` | Capturas y enlace del tablero (sesión 6) |
+| [tablero/](tablero/README.md) | Enlace, contenido y límites del tablero final en Data Studio |
 
 ## Reglas del repositorio
 
