@@ -3,8 +3,8 @@
 Capturas y enlace del tablero (sesión 6).
 https://datastudio.google.com/reporting/7da0593d-67a0-4eea-8c4d-9eb6cf90a28d
 
-<img width="1194" height="739" alt="Captura de pantalla 2026-12-14 a la(s) 6 38 44 p m" src="https://github.com/user-attachments/assets/fd80eead-d56a-4fa1-b505-b4240c642634" />
-<img width="1191" height="779" alt="Captura de pantalla 2026-12-14 a la(s) 6 38 53 p m" src="https://github.com/user-attachments/assets/c949d424-a89a-4c39-9ce6-406b18248ab9" />
+<img width="595" height="799" alt="Captura de pantalla 2026-12-15 a la(s) 8 22 46 p m" src="https://github.com/user-attachments/assets/5be9a2fe-113c-487c-a1a2-9c3fdc286458" />
+
 
 ## Conciliación: tablero frente al cuaderno
 
